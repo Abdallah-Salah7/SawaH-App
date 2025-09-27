@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+
+# System / OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+*.swp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Documents (if you don't want to version control)
+*.docx
+*.pdf
+*.pptx
+*.xlsx
